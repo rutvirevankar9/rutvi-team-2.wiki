@@ -3,4 +3,4 @@
 |Name|address|photo|hobbies|
 |----|-------|-----|-------|
 |Sanjana R Soraganvi|terdal|![Beach](https://unsplash.com/s/photos/sea-beach)|cooking|
-|Rutvi R Revankar|Karwar|![](https://www.indiamart.com/proddetail/residential-bunglow-20868336512.html)|
+|Rutvi R Revankar|Karwar|![Bungalow](https://www.indiamart.com/proddetail/residential-bunglow-20868336512.html)|
