@@ -2,4 +2,5 @@
 ## team members
 |Name|address|photo|hobbies|
 |----|-------|-----|-------|
-|Sanjana R Soraganvi|terla|
+|Sanjana R Soraganvi|terdal|![Beach](https://unsplash.com/s/photos/sea-beach)|cooking|
+|Rutvi R Revankar|Karwar|
